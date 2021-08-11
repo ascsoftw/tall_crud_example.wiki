@@ -1,0 +1,3 @@
+Package Supports generating Livewire Component which allows the User to Add as well as Edit a Record. User can defined Field for Add and Edit Form. User can also set the Validation for each Field. It is also possible to Store a Related Field. Form opens up in a Modal. Below Video shows how to use this Functionality.
+
+[![Youtube](http://img.youtube.com/vi/z_lvH-DsknU/0.jpg)](http://www.youtube.com/watch?v=z_lvH-DsknU "Add Edit Modal")
