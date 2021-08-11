@@ -1,0 +1,3 @@
+Package Supports Eager Loading Count of a Related Model. For eg. if you have a Relationship like **Tag belongsToMany Product** and you want to display the Listing of Tags as well as display the Count of Products related to that Tag you can use the Eager Load Count Functionality. Below Video explains how to use this Functionality.
+
+[![Youtube](http://img.youtube.com/vi/SuHIvEZZG0s/0.jpg)](http://www.youtube.com/watch?v=SuHIvEZZG0s "Eager Load Count")
