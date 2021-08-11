@@ -1,0 +1,3 @@
+Package Supports Eager Loading a Related Model. Eager Loading a Related Model avoids the N+1 Problem. For eg. if you have a Relationship like **Product BelongsTo Brand** and you want to display the Listing of Products as well as display the Name of Brand in the Listing, you can use the Eager Load Functionality. Below Video explains how to use this Functionality.
+
+[![Youtube](http://img.youtube.com/vi/eDe0hb5-xUY/0.jpg)](http://www.youtube.com/watch?v=eDe0hb5-xUY "Eager Load")
